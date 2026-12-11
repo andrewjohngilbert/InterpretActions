@@ -1,144 +1,127 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-81D6829LG0');
-</script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-81D6829LG0');
+  </script>
 
   <meta charset="utf-8">
-  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
-  <!-- Replace the content tag with appropriate information -->
-  <meta name="description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container. To mimic this we build on a model which uses positions of objects and hands, and their motions, to recognise the activity taking place. To improve this model we focussed on three of the most confused classes (for this model)  and identified that the lack of 3D information was the major problem.">
-  <meta property="og:title" content="Interpretable Action Recognition on Hard to Classify Actions"/>
-  <meta property="og:description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container. To mimic this we build on a model which uses positions of objects and hands, and their motions, to recognise the activity taking place. To improve this model we focussed on three of the most confused classes (for this model)  and identified that the lack of 3D information was the major problem."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/InterpretActions/"/>
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
-  <meta property="og:image" content="assets/InterpretActions_Teaser.png" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-
-  <meta name="twitter:title" content="Interpretable Action Recognition on Hard to Classify Actions">
-  <meta name="twitter:description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container. To mimic this we build on a model which uses positions of objects and hands, and their motions, to recognise the activity taking place. To improve this model we focussed on three of the most confused classes (for this model)  and identified that the lack of 3D information was the major problem.">
-  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
-  <meta name="twitter:image" content="asserts/InterpretActions_Teaser.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- Keywords for your paper to be indexed by-->
-  <meta name="keywords" content="Machine Learning, Depth, Video Understanding,Human, andrew Gilbert, Frank Guerin,">">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-
   <title>Interpretable Action Recognition on Hard to Classify Actions</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-  rel="stylesheet">
+  <meta name="description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container.">
+  <meta name="keywords" content="Machine Learning, Depth, Video Understanding,Human, andrew Gilbert, Frank Guerin,">
+  <meta name="author" content="Anastasia Anichenko, Frank Guerin, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/InterpretActions/">
 
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/InterpretActions/">
+  <meta property="og:title" content="Interpretable Action Recognition on Hard to Classify Actions">
+  <meta property="og:description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Teaser.png">
+  <meta property="og:image:width" content="1602">
+  <meta property="og:image:height" content="524">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Interpretable Action Recognition on Hard to Classify Actions">
+  <meta name="twitter:description" content="We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Teaser.png">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Interpretable Action Recognition on Hard to Classify Actions">
+  <meta name="citation_author" content="Anastasia Anichenko">
+  <meta name="citation_author" content="Frank Guerin">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="European Conference on Computer Vision (ECCV) Workshops">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Paper.pdf">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Interpretable Action Recognition on Hard to Classify Actions",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Anastasia Anichenko"
+      },
+      {
+        "@type": "Person",
+        "name": "Frank Guerin"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
+    ],
+    "datePublished": "2024",
+    "url": "https://andrewjohngilbert.github.io/InterpretActions/",
+    "description": "We investigate a human-like interpretable model of video understanding. Humans recognise complex activities in video by recognising critical spatio-temporal relations among explicitly recognised objects and parts, for example, an object entering the aperture of a container.",
+    "image": "https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Teaser.png",
+    "isPartOf": {
+      "@type": "CreativeWork",
+      "name": "European Conference on Computer Vision (ECCV) Workshops"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
-<body>
+<body class="project-page">
 
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Interpretable Action Recognition on Hard to Classify Actions</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- Paper authors -->
-              <span class="author-block">
-                <a href="F" target="_blank">Anastasia Anichenko</a><sup></sup>,</span>
-                <span class="author-block">
-                  <a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank">Frank Guerin</a><sup></sup>,</span>
-                  <span class="author-block">
-                    <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a><sup></sup>,</span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <span class="author-block">University of Surrey<br> <a href="https://eccv2024.ecva.net/" target="_blank">The European Conference of Computer Vision 2024, </a> <a href="https://sites.google.com/view/hcvworkshop2024" target="_blank">Human-inspired Computer Vision Workshop</a>              
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- Arxiv PDF link -->
-                      <span class="link-block">
-                        <a href="https://andrewjohngilbert.github.io/InterpretActions/assets/InterpretActions_Paper.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- Supplementary PDF link -->
-                   <span class="link-block">
-                      <a href="assets/InterpretActions_Poster.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Poster</span>
-                    </a>
-                  </span>
- 
-                  <!-- Github link -->
-              <!--    <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-              -->
-
-                
-            </div>
-          </div>
-        </div>
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Interpretable Action Recognition on Hard to Classify Actions</h1>
+      <div class="publication-authors">
+        <span class="author-block">Anastasia Anichenko,</span>
+        <span class="author-block"><a href="https://www.surrey.ac.uk/people/frank-guerin" target="_blank" rel="noopener">Frank Guerin</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>University of Surrey</span>
+      </div>
+      <p class="venue"><a href="https://eccv2024.ecva.net/" target="_blank" rel="noopener">European Conference on Computer Vision (ECCV) 2024</a>, <a href="https://sites.google.com/view/hcvworkshop2024" target="_blank" rel="noopener">Human-inspired Computer Vision Workshop</a></p>
+      <div class="publication-links">
+        <a class="button" href="assets/InterpretActions_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+        <a class="button" href="assets/InterpretActions_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-image" aria-hidden="true"></i></span><span>Poster</span></a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
+  <section class="section is-tight">
+    <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="assets/InterpretActions_Teaser.png">
-      <h2 class="subtitle has-text-centered">
-        Activity frames illustrating the 5 phases for the action ’Putting something into something’. (red and blue bounding boxes indicate objects and light blue the hand)
-      </h2>
+      <img src="assets/InterpretActions_Teaser.png" alt="Activity frames illustrating the 5 phases for the action ’Putting something into something’. (red and blue bounding boxes indicate objects and light blue…" width="1602" height="524">
+      <p class="figure-caption">Activity frames illustrating the 5 phases for the action ’Putting something into something’. (red and blue bounding boxes indicate objects and light blue the hand)</p>
     </div>
   </div>
-</section>
-<!-- End teaser video -->
+  </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -150,65 +133,43 @@
       </div>
     </div>
   </div>
-</section>
-<!-- End paper abstract -->
+  </section>
 
-
-
-<!-- Paper poster -->
-
-  <section class="hero is-small is-light">
-  <div class="hero-body">
+  <section class="section" id="poster">
     <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <iframe  src="assets/InterpretActions_Poster.pdf" width="100%" height="1000">
-          </iframe>
-        
+      <h2 class="title is-3">Poster</h2>
+      <iframe class="document-embed" src="assets/InterpretActions_Poster.pdf" title="Poster: Interpretable Action Recognition on Hard to Classify Actions" loading="lazy"></iframe>
+      <div class="publication-links">
+        <a class="button" href="assets/InterpretActions_Poster.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Open the poster</span></a>
       </div>
     </div>
   </section>
-<!--End paper poster -->
 
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <h2 class="title">BibTeX</h2>
-      <pre><code>@inproceedings{Anichenko:InterpretActions:ECCVWS:2024,
-        AUTHOR = Anichenko, Anastasia and Guerin, Frank and Gilbert, Andrew ",
-        TITLE = "Interpretable Action Recognition on Hard to Classify Actions",
-        BOOKTITLE = " The European Conference of Computer Vision 2024, Human-inspired Computer Vision Workshop",
-        YEAR = "2024",
-        }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@inproceedings{Anichenko:InterpretActions:ECCVWS:2024,
+  author    = {Anichenko, Anastasia and Guerin, Frank and Gilbert, Andrew},
+  title     = {Interpretable Action Recognition on Hard to Classify Actions},
+  booktitle = {The European Conference of Computer Vision 2024, Human-inspired Computer Vision Workshop},
+  year      = {2024}
+}</code></pre>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FInterpretActions%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FInterpretActions%2F&amp;text=Interpretable%20Action%20Recognition%20on%20Hard%20to%20Classify%20Actions" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+</body>
+</html>
